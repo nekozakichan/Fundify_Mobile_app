@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Fundify</string>
+
+    <!-- OnBoarding Activity -->
+    <string name="onboarding1_desc">Need cash fast? Our Loan App makes borrowing simple, quick,
+        and hassle-free! Apply for a loan in just a few taps and get approved instantly</string>
+    <string name="onboarding2_desc">Set up your various cards to use in a single platform</string>
+    <string name="onboarding3_desc">In this  app you can  loan in just few steps</string>
+
+
+    <!-- Login Activity -->
+    <string name="privacy">Agree to Privacy Policy and Terms\nI have read and agreed with the Privacy notice, Terms and Conditions</string>
+
+    <!-- Main Activity -->
+
+    <string name="Loan_amount">Loan Amount(₱)</string>
+    <string name="borrow_now">Borrow Now</string>
+    <string name="how_to_loan">How to Loan</string>
+    <string name="security_center">Security Center</string>
+    <string name="refresh_icon_desc">Refresh</string>
+    <string name="chat_icon_desc">Chat</string>
+
+    <!-- Customer service -->
+    <string name="Greetings">I am Fundy and have customized the following question for you</string>
+    <string name="fqa">Can I request for higher amount?</string>
+    <string name="FQA">To apply for a credit limit increase, you may submit additional information
+        or documents under the Special Offer section of our Fundify app. Just tap on Increase limit
+        and fill out or submit the necessary information being asked on your selected option
+        (Gcash, Smile, Company Email, PRC, GSIS, or Credit Card) under the Certification tab.
+        You will receive a notification regarding its result within 24 hours.</string>
+    <string name="fqa1">What are the Disbursement Channel?</string>
+    <string name="FQA1">You can get your loan on the following disbursement channels:
+        *Coins.ph *Gcash *Grabpayph *PayMaya Bank (Refer to the app to check the list of accredited banks)</string>
+    <string name="fqa2">How to reloan?</string>
+    <string name="FQA2">You may process your re-loan once your full payment for your current
+        loan has been reflected in your account. If there was a delay with the posting of your
+        repayment, kindly send us an email at cs@fundifyph.com together with the details and
+        supporting documents below: 1. Registered mobile number. 2. Copy of your proof of payment.</string>
+    <string name="fqa3">How to cancel my loan?</string>
+    <string name="FQA3">We regret to inform you that we don\'t have the facility to process loan cancellations once the application has been submitted and is already in process.</string>
+    <string name="fqa4">My application is rejected</string>
+    <string name="FQA4">We regret to inform you that we don\'t have the facility to process loan cancellations once the application has been submitted and is already in process.</string>
+    <string name="fqa5">My application is rejected</string>
+    <string name="FQA5">Thank you for applying for a cash loan with Fundify, and we\'re sorry to hear the result of your application. Our automated system decides the outcome of the loan application based on the various factors from the information and documents you have provided. Rest assured, you may still re-apply for a cash loan. We request your patience in processing another application on the date indicated in your Fundify app. We\'re looking forward to having a transaction with you!</string>
+    <string name="fqa6">Follow-up loan approval.</string>
+    <string name="FQA6">Thank you for applying for a cash loan with Fundify. Please be advised that you may also check the loan updates and status in your Fundify app. Once approved, you will also receive a notification, and the loan is successfully credited to your chosen disbursement account.</string>
+    <string name="fqa7">Follow-up my loan disbursement.</string>
+    <string name="FQA7">Thank you for applying for a cash loan with Fundify. Please be advised that you may check the loan updates and status in your Fundify app. Usually, the disbursement takes 24 hours to process and might take longer than usual in case there is an issue with the provided withdrawal method. Rest assured that you will get notified once the loan has been disbursed to your account.</string>
+    <string name="fqa8">Why the approval is taking so long?</string>
+    <string name="FQA8">We apologize for the inconvenience. Please be advised that processing the application evaluation takes 24 to 48 hours. We recommend keeping your phone active to answer our verification officer\'s call. You may also monitor your loan application status through the Juanhand app.</string>
+    <string name="fqa9">Can I request for an extension?</string>
+    <string name="FQA9">We\'d love to help you in extending your loan repayment date. However, we regret to inform you that we don\'t have permission to accommodate your request. We advise you to refer to the app to check your eligibility for a loan extension. It will appear under the Bill tab under the repayment button 1 to 2 days before your loan repayment date.</string>
+    <string name="fqa10">What is the status of my payment?</string>
+    <string name="FQA10">We appreciate you taking the time to contact Fundify regarding your payment status. Please be advised that you may also monitor your payment status through the Fundify app. If there was a delay with the posting of your payment, please send us an email at cs@fundifyph.com together with the following details:\n\n1. Registered mobile number\n2. Copy of proof of payment</string>
+
+</resources>

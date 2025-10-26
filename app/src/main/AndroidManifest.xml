@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/circle_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/circle_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fundify"
+        tools:targetApi="31">
+        <activity
+            android:name=".Setting_activity"
+            android:exported="false" />
+        <activity
+            android:name=".MyProfile_activity"
+            android:exported="false" />
+        <activity
+            android:name=".LoanHistoryAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".Borrow_now_activity"
+            android:exported="false" />
+        <activity
+            android:name=".Customer_service_activity"
+            android:exported="false" />
+        <activity
+            android:name=".Help_center_activity"
+            android:exported="false" />
+        <activity
+            android:name=".Like_us"
+            android:exported="false" />
+        <activity
+            android:name=".Repayment_record"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.MePage"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.BillPage"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.HomePage"
+            android:exported="false" />
+        <activity
+            android:name=".Signup_activity"
+            android:exported="false" />
+        <activity
+            android:name=".Login_otp_activity"
+            android:exported="false" />
+        <activity
+            android:name=".Login_activity"
+            android:exported="true" />
+        <activity
+            android:name=".Navigation"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".GetStarted"
+            android:exported="true" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".splash"
+            android:exported="true" />
+    </application>
+
+</manifest>
